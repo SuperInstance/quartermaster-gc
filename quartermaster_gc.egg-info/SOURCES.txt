@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+quartermaster_gc/__init__.py
+quartermaster_gc/gc.py
+quartermaster_gc.egg-info/PKG-INFO
+quartermaster_gc.egg-info/SOURCES.txt
+quartermaster_gc.egg-info/dependency_links.txt
+quartermaster_gc.egg-info/top_level.txt
+tests/test_quartermaster_gc.py
